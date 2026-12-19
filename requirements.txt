@@ -1,0 +1,11 @@
+﻿pymupdf==2.1
+pytesseract==0.3.13
+pillow==13.0.0
+streamlit==1.67.0
+pydantic==2.14.3
+google-genai==3.3.0
+pytest==9.2.0
+# Phase 2: agent framework (loop, limits, retries come from these, not from our code)
+langgraph==1.2.22
+langchain==1.5.0
+langchain-google-genai==4.5.0
