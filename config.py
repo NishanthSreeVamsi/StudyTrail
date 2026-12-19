@@ -27,7 +27,7 @@ OCR_FRAGMENT_MIN_LINES = 10
 OCR_FRAGMENT_RATIO = 0.5      # share of lines with <= 2 words
 
 # LLM
-GEMINI_MODEL = os.environ.get("GEMINI_GENERATION_MODEL", "gemini-3.6-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_GENERATION_MODEL", "gemini-3.5-flash-lite")
 MAX_PROMPT_CHARS = 300_000
 SOLVER_CONTEXT_CHARS = 40_000
 LLM_TIMEOUT_S = 120

@@ -26,7 +26,7 @@ DOMAINS = ["Science", "Biology", "Physics", "Chemistry", "Mathematics", "Social 
 KEEP_ACROSS_UPLOADS = {"model", "allow_general"}
 with st.sidebar:
     st.header("Settings")
-    MODELS = [config.GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+    MODELS = [config.GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
     st.selectbox("Gemini model", list(dict.fromkeys(MODELS)), key="model",
                  help="Free-tier quotas are per model; switch if one hits its daily limit.")
     st.checkbox("Allow outside knowledge (labelled)", key="allow_general",
